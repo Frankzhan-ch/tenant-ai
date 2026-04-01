@@ -4,7 +4,7 @@ langchain==0.2.14
 langchain-community==0.2.12
 langchain-openai==0.1.22
 
-faiss-cpu==1.8.0.post1
+faiss-cpu>=1.12.0,<1.14.0
 pymupdf==1.24.10
 pandas==2.2.2
 numpy==1.26.4
